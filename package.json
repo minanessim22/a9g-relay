@@ -1,0 +1,12 @@
+{
+  "name": "a9g-tls-relay",
+  "version": "1.0.0",
+  "description": "TLS-terminating HTTP relay for A9G GPS tracker -> return.codes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
